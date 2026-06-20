@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Futuristic Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>NEON GALLERY</h1>
+        <p>Click on any image to expand</p>
+    </header>
+
+    <div class="gallery-container">
+        <div class="gallery-item"><img src="https://picsum.photos/600/400?random=1" alt="Cyber 1"></div>
+        <div class="gallery-item"><img src="https://picsum.photos/600/400?random=2" alt="Cyber 2"></div>
+        <div class="gallery-item"><img src="https://picsum.photos/600/400?random=3" alt="Cyber 3"></div>
+        <div class="gallery-item"><img src="https://picsum.photos/600/400?random=4" alt="Cyber 4"></div>
+        <div class="gallery-item"><img src="https://picsum.photos/600/400?random=5" alt="Cyber 5"></div>
+        <div class="gallery-item"><img src="https://picsum.photos/600/400?random=6" alt="Cyber 6"></div>
+    </div>
+
+    <div id="lightbox" class="lightbox">
+        <span class="close-btn" onclick="closeLightbox()">&times;</span>
+        <button class="nav-btn prev-btn" onclick="changeImage(-1)">&#10094;</button>
+        <div class="lightbox-content">
+            <img id="lightbox-img" src="" alt="Expanded View">
+        </div>
+        <button class="nav-btn next-btn" onclick="changeImage(1)">&#10095;</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
